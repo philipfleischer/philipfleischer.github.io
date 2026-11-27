@@ -13,7 +13,7 @@ links: []
 
 **TEK5520: Cybersecurity in Industrial Systems** at the University of Oslo, autumn 2026. The course is about security in industrial communication networks, such as oil and gas, smart grids and industrial automation, including the sensor and mobile systems they rely on. It covers how basic security principles apply in these networks, relevant industrial security standards, risk-reduction techniques, intrusion detection and protection mechanisms, and incident monitoring and response. A central theme is the "system of systems" problem: many communication technologies (WirelessHART, ZigBee, 2G to 4G, WLAN and more) have to run side by side and still be secure and reliable enough for critical operations.
 
-The course has two large individual assignments, both about WannaCry.
+The course has two large individual assignments, both about WannaCry, each with a report and a presentation. Both are completed.
 
 ## Assignment 1: WannaCry and its impact on ICS and SCADA systems
 
@@ -34,7 +34,7 @@ One unpatched, network-reachable SMB service was enough. No phishing, stolen cre
 
 ## Assignment 2: WannaCry Attack Flow, MITRE ATLAS and zones and conduits
 
-*Individual report.*
+*Individual report and presentation.*
 
 The second assignment continues the WannaCry analysis from Assignment 1. It models the attack as a structured Attack Flow, extends the flow with AI-related techniques from MITRE ATLAS, analyses every action for detection, prevention and response, and redesigns the affected network with the zone and conduit method from ISA/IEC 62443-3-2.
 
@@ -94,6 +94,15 @@ The design follows the zone and conduit requirements ZCR 1 to 7. For a flat netw
 
 With C1 and C3 denying SMB and the industrial DMZ in place, a WannaCry-type worm could still infect enterprise IT but could no longer reach OT, so the impact is limited to IT systems. The security levels are assumptions for illustration and would have to be confirmed in a detailed risk assessment with plant-specific data.
 
+### Presentation
+
+The presentation walks through the four questions in the same order as the report, using the three diagrams: the Attack Flow and its two threads, the ATLAS overlay grouped into easier, stealthier and more damaging, the three top mitigations, and the zones and conduits design shown as ZCR 1 to 4 (the flat starting point) and ZCR 5 to 7 (after the improvements). The summary in four lines:
+
+- **Q1:** One kill switch, one vulnerability and reachable SMB shaped the whole attack flow.
+- **Q2:** AI could make the attack easier, faster, stealthier and more damaging, but the worm still needs a reachable, vulnerable host.
+- **Q3:** Patching, segmentation, and detection with recovery are the three mitigations with the most effect.
+- **Q4:** Zones and conduits let a worm reach IT, but not OT.
+
 ## Repository
 
-The reports, presentations, diagram sources and course notes are in my course repository, which is private while the course runs. Available on request.
+The reports, presentations, diagram sources (Attack Flow Builder and draw.io) and course notes are in my course repository, which is private. Available on request.
